@@ -1,25 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="UTF-8">
-<title>OUR — Origin Sign</title>
+<!-- EST – Origin Tool Index -->
 
-<style>
-    body {
-        margin: 0;
-        background: #000;
-        color: #66ccff;
-        font-family: monospace;
-        text-align: center;
-        padding-top: 20vh;
-        letter-spacing: 2px;
-    }
-</style>
+<suite>EST</suite>
 
-</head>
-<body>
+<slide>dimension.flow()</slide>
 
-<h1>Ich bin EURE</h1>
+<div class="puzzle" data-piece="EST"></div>
 
-</body>
-</html>
+<script>
+// EST: Ursprung / Establish / Startpunkt
+const EST = {
+  origin: Date.now(),
+  log(msg) {
+    console.log("[EST] " + msg);
+  },
+  getOrigin() {
+    return this.origin;
+  }
+};
+
+// Startmeldung
+EST.log("Ursprung gesetzt: " + EST.getOrigin());
+</script>
